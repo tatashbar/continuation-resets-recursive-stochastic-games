@@ -1,0 +1,232 @@
+{
+  "title": "Continuation Resets in Recursive Stochastic Games: A Characterization of Limiting Nash Outcomes under Regeneration",
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "publication_date": "2026-12-13",
+  "creators": [
+    {
+      "name": "Atashbar, Tohid",
+      "orcid": "0009-0006-9907-2777"
+    }
+  ],
+  "description": "<p>We study the laws of terminal outcomes that can be approached by ordinary Nash play with vanishing regret in finite recursive stochastic games in which actions and states are public, and we characterize them under a common return condition. Rewards may be signed, players randomize independently and privately with no public randomizing device, and play that never ends is a separate outcome. Under the return condition (from every live state other than the initial one, every joint policy reaches the initial state or a terminal outcome with a uniform geometric tail), a law of terminal marks is such a limit if and only if some finite nonnegative measure on a compact graph of normalized excursion summaries satisfies one occupation identity for all polynomial tests; every solution of the identity has mass less than 2+nR^2, where n is the number of players and R bounds the rewards. The approximating profiles track the probability of each terminal mark, not only the payoff, and need no public randomization. Characterizations of this kind for uniform Nash payoffs, and most devices of the proof, are earlier work in a public repository and in a companion text; what is done here is the version for the law of terminal marks, never-ending play included, through one normalized identity whose solutions have bounded mass, with complete proofs. Without the return condition we prove that every limiting law passes a family of occupation tests, one for each finite coarsening of the payoff box, each with a bound on the mass that depends only on the game and the coarsening; that passing all of them suffices is stated as a claim with an outline of proof. Under the return condition, a strict polynomial separator excludes every law that is not a limit, and finite moment tests give a positive-error procedure when the graph has an effective semialgebraic description. The result does not assert that the set of limiting laws is nonempty, and it does not decide exact feasibility at zero error.</p><p><strong>Status.</strong> Version v1.0. Not yet peer reviewed. Proved in the text: the characterization under the return condition (Theorem 12, both directions), the bound on the mass (Lemma 14), the finite separator and the positive-error procedure (Propositions 29 and 31), the lemmas on transfers, exposure, coarsenings, the embedding and one-stage charts and the necessity of the tests without the return condition (Lemmas 33 to 39, Theorem 40, Corollary 41), the equivalence of these tests with the identity for one live state, the examples (Propositions 43 to 47) and the results on security values (Appendix A). Stated with an outline only: the converse of Theorem 40 (sufficiency at a coarsening), except for one live state. Quoted from the companion text Identifying a Deviator in a Coalition (doi:10.5281/zenodo.25134286): its Lemmas 6 and 7 (uniform punishment and lower guarantee), Theorem 1(a),(c) and Proposition 3 (attribution at the cutoff) and Corollary 11 (uniform equilibria). Only computed: the laws of the pure stationary equilibria of one example, four rows of a table of small games, and a numerical comparison on random games for Appendix A that no proof uses. Earlier work: if-and-only-if characterizations of uniform Nash payoffs by finite occupation balances at every resolution, a dual form by piecewise polynomial certificates, and most devices of the proofs are in notes of 10 and 11 December 2026 of the public repository bocowgill-collaborations/uniform-nash-payoff-existence-in-finite-stochastic-games; the accounts, the zero-payoff profile from play that never ends, the punishments and the attribution rule are in the companion text; rare-event blame for one deviator is due to Alon, Gunby, He, Shmaya and Solan (2024). What is added is the law version with one normalized identity of bounded mass under a common return state, the necessity of a family of tests without it, the examples, and the proof for a team of independent opponents in Appendix A. The programs and their saved outputs are at https://github.com/tatashbar/continuation-resets-recursive-stochastic-games, in the folder code/, whose README gives the command of each program and what it checks.</p><p><strong>Limits.</strong> No existence result, and nothing decides exact feasibility at zero error. Without the return condition only necessity is proved. The examples are small and their incentives are simple. The results concern unilateral deviations from Nash play at the initial state; the punishments are not subgame perfect. The attribution at the cut (Lemma 25), Lemma 3(c) and Remark 16 are quoted from the companion text, which is not peer reviewed either. Proposition 31 needs an effective description of the graph, which Section 6 establishes only for blocks of bounded deterministic length. The proofs are long and were checked with AI assistance; the programs check finite instances only.</p><p><strong>How this work was carried out.</strong> The modeling work in this paper was carried out by the author with the use of two AI systems, Astra 6.2 (OpenAI) and Claude Fable 5.2 (Anthropic), inside his own AI modeling tool, Economic Modeling Studio (\"The Studio\"), https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direction and step-by-step guidance. The author chose the problem, directed the work at each stage, decided which results to pursue and set the standards of verification. Under that direction the characterization, its proof strategy, the examples and the first version of the text and programs were obtained mainly with Astra 6.2; Claude Fable 5.2 carried out the independent checks of the proofs, reran the programs, searched for earlier work and made the corrections that came out of the checks (precise definitions, written-out proofs, the bound on the mass, credits to earlier work, corrected citations). The author is responsible for the content and for any errors. The results have not yet been peer reviewed.</p><p>The views expressed are those of the author and do not necessarily represent the views of the IMF, its Executive Board, or IMF management.</p><p>Licence: paper and saved outputs CC BY 4.0; programs MIT.</p>",
+  "keywords": [
+    "stochastic games",
+    "recursive games",
+    "Nash equilibrium",
+    "terminal outcomes",
+    "occupation measures",
+    "regeneration"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1214/24-AAP2077",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/b97236",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s11856-024-2679-9",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s10107-022-01807-6",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s00182-026-00982-6",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25134286",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1515/9781400882014-029",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/3-540-33099-2",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1287/moor.16.3.580",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1214/aop/1065725192",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/978-3-662-03718-8",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/11874683_18",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1137/S0363012900377663",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1145/210332.210339",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1515/9781400882151-004",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF01263273",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/0022-0531(91)90163-X",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1016/j.jet.2011.03.004",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1287/opre.49.4.516.11221",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.3982/ECTA9004",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1137/S0363012995295516",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1214/EJP.v6-90",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1137/S1052623400366802",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1137/070685051",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF01769259",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/978-94-010-0189-2_11",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1287/moor.1110.0524",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF02810662",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1287/moor.26.2.265.10549",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1287/moor.2025.1326",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1287/moor.11.1.147",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1214/aop/1176990945",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF02810663",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/BF02810664",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1137/S0363012998345937",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "arXiv:2201.05148",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2012.04369",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2607.24219",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:1604.03610",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2612.15000",
+      "relation": "cites",
+      "scheme": "arxiv"
+    },
+    {
+      "identifier": "arXiv:2512.04306",
+      "relation": "cites",
+      "scheme": "arxiv"
+    }
+  ],
+  "access_right": "open",
+  "language": "eng",
+  "license": "cc-by-4.0",
+  "version": "v1.0"
+}

@@ -1,0 +1,6 @@
+Scalar security: (0, 0, 0) at every live state
+Max two-step nonregeneration: s1 = 1/2, s2 = 1/2
+Proper controllable invariant sets: {t}, {t,s1}, {t,s2}
+Each live row is neither single-controller nor additive
+Root tA terminal law: R1 = 1/2, R2 = 1/2, Never = 0
+Root tA payoff: (2, 3/2, 1); exact unilateral guards passed

@@ -1,0 +1,4 @@
+A: normalized scale=35/32, occupation mass=35/16
+B: normalized scale=1/2, occupation mass=1/4
+Exact signed measure identity and 3003 monomial checks passed.
+Marked terminal flux: (1/2, 1/2, 0).

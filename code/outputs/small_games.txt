@@ -1,0 +1,46 @@
+======================================================================
+Example A (exact cyclic equilibrium): FTV 3-player quitting game, D empty
+  drift equation (exact) and A_g = b^{-1}(int P dC - P(u)) (float) hold on all charts
+  occupation identity, 40 random cubic polynomials: max |lhs-rhs| = 0
+  mass of nu = 23/7 = 3.2857142857142856 ; bound 1+trCov = 39/7 = 5.571428571428571 ; 2+nR^2 = 29
+  int k_z dnu = pi_z for every mark (exact)
+  x = {1: Fraction(1, 2), 2: Fraction(1, 2), 3: Fraction(1, 2)} ; root regret eps = 0 ; honest payoff ['1', '2', '1']
+  B at phases: {1: ['1', '2', '1'], 2: ['1', '1', '2'], 3: ['2', '1', '1']}
+  U_i <= u_i on all charts: True ; expected total debt sum_i,j gamma = 0 <= n eps = 0 : True
+  E sum b = 3.2857142857142856 <= 2 + nR^2 + 2nR eps = 29.0 : True
+  |X(h_0) - q_eps| = 0.0
+======================================================================
+Example A (perturbed profile, positive regret): FTV 3-player quitting game, D empty
+  drift equation (exact) and A_g = b^{-1}(int P dC - P(u)) (float) hold on all charts
+  occupation identity, 40 random cubic polynomials: max |lhs-rhs| = 0
+  mass of nu = 1807538952154438729/556805393000602000 = 3.2462669630652887 ; bound 1+trCov = 2187988512889/397150779601 = 5.509213692308942 ; 2+nR^2 = 29
+  int k_z dnu = pi_z for every mark (exact)
+  x = {1: Fraction(1, 2), 2: Fraction(11, 20), 3: Fraction(9, 20)} ; root regret eps = 58/701 ; honest payoff ['643/701', '1420/701', '741/701']
+  B at phases: {1: ['1', '60/29', '33/31'], 2: ['171/200', '33/29', '66/31'], 3: ['19/10', '33/29', '33/31']}
+  U_i <= u_i on all charts: True ; expected total debt sum_i,j gamma = 120/899 <= n eps = 174/701 : True
+  E sum b = 3.2462669630652887 <= 2 + nR^2 + 2nR eps = 30.489300998573466 : True
+  |X(h_0) - q_eps| = 0.09367577201620964
+======================================================================
+Example B: two-player stationary quitting equilibrium
+  drift equation (exact) and A_g = b^{-1}(int P dC - P(u)) (float) hold on all charts
+  occupation identity, 40 random cubic polynomials: max |lhs-rhs| = 0
+  mass of nu = 1 = 1.0 ; bound 1+trCov = 2 = 2.0 ; 2+nR^2 = 4
+  int k_z dnu = pi_z for every mark (exact)
+======================================================================
+Example C: half termination, half Never (zero-safe atom with mass 1/2)
+  drift equation (exact) and A_g = b^{-1}(int P dC - P(u)) (float) hold on all charts
+  occupation identity, 40 random cubic polynomials: max |lhs-rhs| = 0
+  mass of nu = 5/4 = 1.25 ; bound 1+trCov = 3/2 = 1.5 ; 2+nR^2 = 3
+  int k_z dnu = pi_z for every mark (exact)
+======================================================================
+Example D: only Never approachable
+  drift equation (exact) and A_g = b^{-1}(int P dC - P(u)) (float) hold on all charts
+  occupation identity, 40 random cubic polynomials: max |lhs-rhs| = 0
+  mass of nu = 1 = 1.0 ; bound 1+trCov = 1 = 1.0 ; 2+nR^2 = 3
+  int k_z dnu = pi_z for every mark (exact)
+======================================================================
+Example E: immediate deterministic termination
+  drift equation (exact) and A_g = b^{-1}(int P dC - P(u)) (float) hold on all charts
+  occupation identity, 40 random cubic polynomials: max |lhs-rhs| = 0
+  mass of nu = 1 = 1.0 ; bound 1+trCov = 1 = 1.0 ; 2+nR^2 = 3
+  int k_z dnu = pi_z for every mark (exact)

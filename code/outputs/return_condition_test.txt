@@ -1,0 +1,2 @@
+trials with return condition true/false: {'cond_true': 2458, 'cond_false': 1542}
+mismatches or tail-bound failures: 0
