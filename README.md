@@ -111,7 +111,7 @@ https://github.com/tatashbar/Economic-Modeling-Studio, under the author's direct
 characterization, its proof strategy, the examples and the first version of the text and programs were obtained
 mainly with Astra 6.2; Claude Fable 5.2 carried out the independent checks of the proofs, reran the programs,
 searched for earlier work and made the corrections that came out of the checks. See the section of that name in the
-paper. The author is responsible for the content and for any errors.
+paper. The author has read the statements of the results and followed the overall structure of the proofs, but has not checked every argument line by line. The author is responsible for the content and for any errors.
 
 The views expressed are those of the author and do not necessarily represent the views of the IMF, its Executive
 Board, or IMF management.
