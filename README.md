@@ -2,6 +2,8 @@
 
 Tohid Atashbar. Version v1.0, 13 December 2026. Not yet peer reviewed.
 
+Archived on Zenodo: https://doi.org/10.5281/zenodo.25139020 (all versions). Version 1.0: https://doi.org/10.5281/zenodo.25139021 .
+
 ## What this is
 
 A paper (`paper/continuation_resets.pdf`, with its LaTeX source `paper/continuation_resets.tex`) and the programs
